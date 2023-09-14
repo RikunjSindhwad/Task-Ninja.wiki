@@ -42,9 +42,7 @@ TaskNinja is a versatile task automation framework designed to simplify and stre
 ## Table of Contents
 
 - [Getting Started](#getting-started)
-- [Workflows](#workflows)
-- [Logging](#logging)
-- [Customization](#customization)
+- [Workflow-Guide](#workflows)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -54,7 +52,89 @@ To get started with TaskNinja, follow these steps:
 
 1. [Installation](https://github.com/RikunjSindhwad/Task-Ninja/wiki/Getting-Started#installation): Learn how to install TaskNinja on your system.
 
+```bash
+git clone https://github.com/RikunjSindhwad/Task-Ninja.git
+cd Task-Ninja
+go build
+./Robensive-TaskNinja
+```
 2. [Your First Workflow](https://github.com/RikunjSindhwad/Task-Ninja/wiki/Getting-Started#your-first-workflow): Create and execute your first workflow using TaskNinja.
+
+```bash
+mkdir -p test/log
+echo robensive.in > test/tld.txt
+echo trickest.io >> test/tld.txt
+```
+```yml
+config:
+  name: "Test"
+  author: "Rikunj Sindhwad"
+  usage: "USAGE: TaskNinja -w Test -v 'HIVE=value'"
+  shell: "/bin/bash"
+  stderrDir: test/log/
+  stdoutDir: test/log/
+vars:
+  HIVE: ""
+tasks:
+  - name: Make Single Directory
+    silent: true
+    parallel: false
+    timeout:
+    stoponerr: false
+    type: 
+    dynamicFile: 
+    dynamicRange:
+    threads:
+    cmds:
+      - echo Hello from 1st
+  - name: Make directories with range
+    silent: true
+    parallel: false
+    timeout:
+    stoponerr: false
+    type: dynamic
+    dynamicFile: 
+    dynamicRange: 1,4
+    threads: 4
+    required:
+    cmds:
+      - sleep 1 {{dynamicRange}}
+  - name: chaos-subdomains
+    silent: true
+    parallel: true
+    timeout:
+    stoponerr: false
+    type: dynamic
+    dynamicFile: test/tld.txt
+    dynamicRange:
+    threads: 3
+    cmds:
+      - sleep 1
+  - name: Wayback-Subdomains
+    silent: true
+    parallel: true
+    timeout:
+    stoponerr: false
+    type: dynamic
+    dynamicFile: test/tld.txt
+    dynamicRange:
+    threads: 7
+    cmds:
+      - sleep 1
+  - name: Merge-passive-subdomains
+    silent: true
+    parallel: false
+    timeout:
+    stoponerr: false
+    type: 
+    dynamicFile: 
+    dynamicRange:
+    required:
+      - chaos-subdomains
+      - Wayback-Subdomains
+    cmds:
+      - sleep 1
+```
 
 ## Workflows
 
