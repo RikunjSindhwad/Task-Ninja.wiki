@@ -42,7 +42,7 @@ TaskNinja is a versatile task automation framework designed to simplify and stre
 ## Table of Contents
 
 - [Getting Started](#getting-started)
-- [Workflow-Guide](#workflows)
+- [Workflow-Guide](#workflow-guide)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -135,8 +135,8 @@ tasks:
     cmds:
       - sleep 1
 ```
-
-## Workflows
+---
+## Workflow Guide
 
 Workflows in TaskNinja help you define and automate a series of tasks. Learn how to create and manage workflows:
 
