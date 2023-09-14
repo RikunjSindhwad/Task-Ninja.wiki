@@ -1,3 +1,4 @@
+
 # Example: Variables Sample
 
 **Description:** This example demonstrates how to use variables in your TaskNinja configuration. It includes a task named "Variables Sample" that echoes the value of the `HIVE` variable. The variable value can be set via the command-line using `-v 'HIVE=value'`.
