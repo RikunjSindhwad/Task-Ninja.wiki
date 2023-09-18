@@ -37,7 +37,7 @@ TaskNinja is a versatile task automation framework designed to simplify and stre
 (-|     (-/_| (-(__  ( |_/    (-|\ | (-|   (-|\ |  (-|   (-/_| 
  _|,    _/  |, ____)  _| \,    _| \|, _|_,  _| \|, __|,  _/  |,
 (      (      (      (        (      (     (      (     (      
-         Made For 🥷  by Robensive                               Version=1.0
+         Made For 🥷  by Robensive                               Version=1.2
 ================================================================================
 ```
 
@@ -141,6 +141,9 @@ tasks:
 ## Workflow Guide
 
 Workflows in TaskNinja help you define and automate a series of tasks. Learn how to create and manage workflows:
+
+Below flowchart explains the behind the scene of workflow.
+![image](https://github.com/RikunjSindhwad/Task-Ninja/assets/54503807/e4a20fc0-af73-43f1-852d-ab895d8a6de7)
 
 
 ### Example: Variables Sample
