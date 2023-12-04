@@ -75,9 +75,9 @@ Below flowchart explains the behind the scene of workflow.
 - **Name**: *Workflow Name*
 - **Author**: *Workflow Author Name*
 - **Usage**: *Display Usage of workflow when no variable supplied*
-- **Shell**:* Default shell to use (bash||sh||powershell) [deprecated]*
+- **Shell**: *Default shell to use (bash||sh||powershell) [deprecated]*
 - **defaultimage**: *Default docker image to be used when no image is specified in the tasks*
-- **hive**:* Local folder to store task data (default: ./hive)*
+- **hive**: *Local folder to store task data (default: ./hive)*
 - **logs**: *A bool input for enable disable logs (default: false)*
 ---
 2. **Vars**: ***Vars contains variables that can be reused in the workflow, It will act like placeholder for curley braces `{{}}` containing defained variable name in the command, inputs, dynamicFile which are part of tasks structure***
