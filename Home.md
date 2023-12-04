@@ -1,4 +1,4 @@
-# TaskNinja Wiki
+# TaskNinja Wiki (V1 - V2 document will be added soon)
 
 TaskNinja is a versatile task automation framework designed to simplify and streamline repetitive tasks. With TaskNinja, you can define workflows, manage dependencies, and automate complex processes with ease.
 
