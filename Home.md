@@ -67,7 +67,11 @@ Workflows in TaskNinja help you define and automate a series of tasks. Learn how
 Below flowchart explains the behind the scene of workflow.
 ![image](https://github.com/RikunjSindhwad/Task-Ninja/assets/54503807/e4a20fc0-af73-43f1-852d-ab895d8a6de7)
 
+
 ### Example: Structure of workflows
+
+![image](https://github.com/RikunjSindhwad/Task-Ninja/assets/54503807/de3f13c2-0bc5-4bf7-96ab-3543e631d9d2)
+
 
 **Structure is divided into 3 parts `config`,`vars`,`tasks`**
 
