@@ -1,5 +1,3 @@
-# TaskNinja Wiki (v2)
-
 TaskNinja is a versatile task automation framework designed to simplify and streamline repetitive tasks. With TaskNinja, you can define workflows, manage dependencies, and automate complex processes with ease. Task ninja splits tasks with the docker containers and with additional functionality its easy to manage multiple tasks with simple yaml file 
 
 
