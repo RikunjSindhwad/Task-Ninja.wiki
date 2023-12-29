@@ -62,6 +62,10 @@ go build
 
 Workflows in TaskNinja help you define and automate a series of tasks. Learn how to create and manage workflows:
 
+### Watch on youtube
+[<img src="https://i.ytimg.com/vi/Kjvv0LRHWy8/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=Kjvv0LRHWy8 "Introduction to Task-Ninja")[<img src="https://i.ytimg.com/vi/3N7C2rNoITU/maxresdefault.jpg" width="50%">](https://www.youtube.com/watch?v=3N7C2rNoITU "Task-Ninja - Practical")
+
+
 Below flowchart explains the behind the scene of workflow.
 
 ![Task-NinjaWC](https://github.com/RikunjSindhwad/Task-Ninja/assets/54503807/e356179f-6cb8-48d0-b6bc-1d22cfca5e5e)
